@@ -1,1 +1,1 @@
-Special Thanks to the [DAAD: German Academic Exchange Service](https://www.daad.de/en/) For Funding [Summer School: GeoTraining](https://geotraining.geomedienlabor.de/doku.php?id=en:start) at[Goethe-Universität — Goethe-Universität Frankfurt](https://www.uni-frankfurt.de/)
+Special Thanks to the [DAAD: German Academic Exchange Service](https://www.daad.de/en/) For Funding [Summer School: GeoTraining](https://geotraining.geomedienlabor.de/doku.php?id=en:start) at [Goethe-Universität — Goethe-Universität Frankfurt](https://www.uni-frankfurt.de/)
