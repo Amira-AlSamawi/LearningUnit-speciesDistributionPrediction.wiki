@@ -1,3 +1,3 @@
-## Welcome to our Learning Unit in species Distribution Prediction!
+## Welcome to our Learning Unit in Species Distribution Prediction on Fogo Island!
 
-![https://geotraining.geomedienlabor.de/doku.php?id=en:courses:description](https://geotraining.geomedienlabor.de/doku.php?id=en:courses:description)
+![https://eoimages.gsfc.nasa.gov/images/imagerecords/6000/6130/fogo_ast_2002239_lrg.jpg](https://eoimages.gsfc.nasa.gov/images/imagerecords/6000/6130/fogo_ast_2002239_lrg.jpg)
