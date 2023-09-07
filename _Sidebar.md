@@ -1,4 +1,4 @@
-**Learning Materials**
+**Learning Unit Overview**
 
 [Home](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki)
 
