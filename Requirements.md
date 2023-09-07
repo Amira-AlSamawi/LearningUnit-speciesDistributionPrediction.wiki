@@ -1,4 +1,4 @@
-●	QGIS Software
-●	R Studio
-●	Remote Sensing Data
-●	Open Source (YouTube)
+* 	QGIS Software
+* 	R Studio
+* 	Remote Sensing Data
+* 	Open Source (YouTube)
