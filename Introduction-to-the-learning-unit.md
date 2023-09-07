@@ -4,7 +4,7 @@ To gain ecological and evolutionary insights and to predict distributions across
 
 
 # Overview 
-Climate change is one of the most significant challenges to biodiversity conservation, particularly in dry tropical islands such as Fogo Island. So, we will use platforms such as R studio and QGIS to deal with species distribution. The best models were obtained using the Random Forest algorithm. Additionally, Fogo Island is the island where endangered trees are more encompassed by protected areas. Overall, this study contributed with new integrated data to support the design and implementation of a strategic plan to promote the conservation and ecological value of Fogo Island endemic trees in this climatically vulnerable country.
+Introduction	Climate change is one of the most significant challenges to biodiversity conservation, particularly in dry tropical islands. So, here we introduce learning machine and tools such as R studio and QGIS to predict species distribution. The best models were obtained using the Random Forest algorithm. The course will use constructive learning theory using study case problem. Contextualized knowledge, applicable knowledge for specific situations, such as Fogo Island. Additionally, Fogo Island is the island where endangered trees are more encompassed by protected areas. Overall, this study contributed with new integrated data to support the design and implementation of a strategic plan to promote the conservation and ecological value of Fogo Island endemic trees in this climatically vulnerable country.
 
 # Duration 
 **9 hours total.**
