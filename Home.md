@@ -5,7 +5,6 @@
 
 # Project Motivation
 The main purpose of the repository is to contribute to the Open Education Resources (OER).
-
 This project is part of a summer school training at Goethe University.
 
 # Sponsors and Contributors
