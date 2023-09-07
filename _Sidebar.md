@@ -8,7 +8,7 @@
 
 [Requirements](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Requirements)
 
-[Literature]
+[Literature](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Literature)
 
 
 **Modules**
