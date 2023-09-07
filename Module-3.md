@@ -4,7 +4,7 @@
 
 ## Materials
 ### Introduction to species distribution modelling in R:
-https://damariszurell.github.io/SDM-Intro/                          
+[Species distribution using R tutorial ](https://damariszurell.github.io/SDM-Intro/      )                    
 
 
 
