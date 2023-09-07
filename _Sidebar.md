@@ -6,7 +6,7 @@
 
 [Learning Outcomes](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Learning-Outcomes)
 
-[Requirements]
+[Requirements](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Requirements)
 
 [Literature]
 
