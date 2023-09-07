@@ -10,4 +10,4 @@ This project is part of a summer school training at Goethe University.
 # Sponsors and Contributors
 Special Thanks to the [DAAD: German Academic Exchange Service](https://www.daad.de/en/) For Funding [Summer School: GeoTraining](https://geotraining.geomedienlabor.de/doku.php?id=en:start) at [Goethe-Universität — Goethe-Universität Frankfurt](https://www.uni-frankfurt.de/)
 
-Special thanks to all the trainers and administration at Goethe University. **YOU MADE A DIFFERENCE! **
+Special thanks to all the trainers and administration at Goethe University. **YOU MADE A DIFFERENCE!**
