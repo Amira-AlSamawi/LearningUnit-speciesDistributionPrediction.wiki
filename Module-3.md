@@ -10,3 +10,5 @@
 
 ## Learning Activities
 Create a predictive model for species distribution for the Fogo Island
+
+## code for this module can be found [here](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/blob/main/Module3_code.r)
