@@ -10,3 +10,5 @@ This [Link](https://drive.google.com/drive/folders/1f9pEdYGeqvokdRINNlAZyF-eu3ix
 
 ## Learning Activities
 Elaborate a Land Cover Classification for the Fogo Island based on the data given
+
+## code for this module can be found [here](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/blob/main/Module2_code.r)
