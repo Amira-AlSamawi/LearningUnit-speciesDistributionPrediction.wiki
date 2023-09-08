@@ -10,6 +10,8 @@
 
 [Literature](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Literature)
 
+[Assessment Criteria](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Assessment)
+
 
 **Modules**
 
@@ -19,6 +21,5 @@
 
 [Module 3](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Module-3-%7C-Species-Distribution-Prediction)
 
-**Assessment and Wrap-up** 
 
-[Assessment Criteria](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Assessment)
+
