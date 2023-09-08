@@ -4,10 +4,18 @@ To gain ecological and evolutionary insights and to predict distributions across
 
 
 # Overview 
-Introduction	Climate change is one of the most significant challenges to biodiversity conservation, particularly in dry tropical islands. So, here we introduce learning machines and tools such as R studio and QGIS to predict species distribution. The best models were obtained using the Random Forest algorithm. The course will use constructive learning theory using study case problems. Contextualized knowledge is applicable knowledge for specific situations, such as Fogo Island. Additionally, Fogo Island is the island where endangered trees are more encompassed by protected areas. Overall, this study contributed with new integrated data to support the design and implementation of a strategic plan to promote the conservation and ecological value of Fogo Island endemic trees in this climatically vulnerable country.
+Welcome to our course. Along with contemporary developments and advances in technology in the fields of research and education, teachers are required to be more creative in following existing developments. We created this course to introduce a learning machine that will help teachers in the learning process. This course is targeted at professors teaching higher education with an intermediate knowledge of remote sensing data analysis. The Species Distribution Prediction is running as three days ( 8 hours per day)  of training in the field of geospatial technologies. Its participants will be qualified to work with geospatial technologies and their application for environmental and remote sensing data analysis.
+The content and learning outcomes of each module will enable students to achieve the expected learning outcome. This course will discuss distribution prediction species. 
+There are three modules in this course which contain code, data, and steps to prepare land cover classification and assessment:
+Module 1 (8h) includes an introduction to environmental data processing and remote sensing through geospatial technology. 
+Module 2 (8h) contains how to make a land cover classification. 
+Module 3 (8h) contains how to make a species distribution prediction. Apart from that, we also provide various literature to help understand R Studio and QGIS. 
+
+Below, in Table 1, you may find the content for each module, along with the learning outcomes, duration, and materials needed.
+
 
 # Duration 
-**9 hours total.**
+**3 days; eight hours per day.**
 
 
 
