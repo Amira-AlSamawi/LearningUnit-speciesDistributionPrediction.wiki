@@ -13,11 +13,11 @@
 
 **Modules**
 
-[Module 1](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Module-1)
+[Module 1](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Module-1-%7C-Introduction-to-Remote-Sensing)
 
-[Module 2](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Module-2)
+[Module 2](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Module-2-%7C-Landcover-Classification)
 
-[Module 3](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Module-3)
+[Module 3](https://github.com/Amira-AlSamawi/LearningUnit-speciesDistributionPrediction/wiki/Module-3-%7C-Species-Distribution-Prediction)
 
 **Assessment and Wrap-up** 
 
