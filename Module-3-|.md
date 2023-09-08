@@ -3,8 +3,8 @@
 3 hours
 
 ## Materials
-### Introduction to species distribution modelling in R:
-[Species distribution using R tutorial ](https://damariszurell.github.io/SDM-Intro/      )                    
+### Introduction to species distribution modeling in R:
+[Species distribution using R tutorial ](https://damariszurell.github.io/SDM-Intro/)                    
 
 
 
